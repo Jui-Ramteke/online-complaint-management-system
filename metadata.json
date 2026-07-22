@@ -1,0 +1,6 @@
+{
+  "name": "Online Complaint Management System",
+  "description": "Online Complaint Management System featuring real-time grievance tracking, SLA monitoring, AI categorization, and administrative workflow management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

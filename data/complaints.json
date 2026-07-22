@@ -1,0 +1,171 @@
+[
+  {
+    "id": "CMP-2026-4981",
+    "title": "Firewall Blocking API Ports for Project Deployment",
+    "description": "My team is attempting to host the backend API for our Language Learning App on the campus internal development server for an upcoming demonstration. However, the required port (8080) is currently restricted by the campus firewall, completely preventing external requests from reaching the application. We need the IT desk to whitelist this port for our assigned IP address.",
+    "category": "Technical",
+    "priority": "High",
+    "status": "Resolved",
+    "createdBy": "Jui (jui_2026)",
+    "userEmail": "jui@student.edu",
+    "assignedTo": "admin_devops (IT Infrastructure)",
+    "resolutionNote": "Issue identified in Technical module regarding \"Firewall Blocking API Ports for Project Deployment\". Performed system diagnostics and verified resolution. Customer notified for confirmation.",
+    "createdAt": "2026-07-22T12:52:31.113Z",
+    "updatedAt": "2026-07-22T12:54:52.046Z",
+    "slaHours": 48,
+    "statusHistory": [
+      {
+        "id": "HIS-1784724751114",
+        "status": "Open",
+        "updatedBy": "Jui (jui_2026)",
+        "timestamp": "2026-07-22T12:52:31.114Z",
+        "note": "Complaint submitted successfully."
+      },
+      {
+        "id": "HIS-1784724892046",
+        "status": "Resolved",
+        "updatedBy": "jui_2026",
+        "timestamp": "2026-07-22T12:54:52.046Z",
+        "note": "Status updated to Resolved"
+      }
+    ]
+  },
+  {
+    "id": "CMP-2026-1001",
+    "title": "Portal Timeout During Exam Fee Payment",
+    "description": "I attempted to pay my semester exam fee via the online student portal. The transaction timed out on the payment gateway, amount was debited from my bank account, but complaint/receipt was not generated.",
+    "category": "Billing",
+    "priority": "High",
+    "status": "In Progress",
+    "createdBy": "std_rahul_99",
+    "userEmail": "rahul.v@student.edu",
+    "assignedTo": "agent_suresh",
+    "resolutionNote": "Contacted finance department to verify payment reference TXN889211. Transaction reconciliation under process.",
+    "createdAt": "2026-07-21T00:45:20.914Z",
+    "updatedAt": "2026-07-22T00:45:20.916Z",
+    "slaHours": 48,
+    "statusHistory": [
+      {
+        "id": "HIS-101",
+        "status": "Open",
+        "updatedBy": "std_rahul_99",
+        "timestamp": "2026-07-21T00:45:20.916Z",
+        "note": "Complaint submitted by student."
+      },
+      {
+        "id": "HIS-102",
+        "status": "Assigned",
+        "updatedBy": "admin_central",
+        "timestamp": "2026-07-21T12:45:20.916Z",
+        "note": "Assigned to Accounts Support Specialist Suresh."
+      },
+      {
+        "id": "HIS-103",
+        "status": "In Progress",
+        "updatedBy": "agent_suresh",
+        "timestamp": "2026-07-22T00:45:20.916Z",
+        "note": "Initiated payment gateway audit with HDFC Bank Merchant desk."
+      }
+    ]
+  },
+  {
+    "id": "CMP-2026-1002",
+    "title": "Lab 3 WiFi Router Dropping Signal Frequently",
+    "description": "The access point in Computer Science Lab 3 continuously drops connection every 10 minutes, interrupting practical programming submissions and online IDE access.",
+    "category": "Infrastructure",
+    "priority": "Medium",
+    "status": "Open",
+    "createdBy": "std_ananya_21",
+    "userEmail": "ananya.k@student.edu",
+    "assignedTo": "Unassigned",
+    "resolutionNote": "",
+    "createdAt": "2026-07-21T22:45:20.916Z",
+    "updatedAt": "2026-07-21T22:45:20.916Z",
+    "slaHours": 72,
+    "statusHistory": [
+      {
+        "id": "HIS-201",
+        "status": "Open",
+        "updatedBy": "std_ananya_21",
+        "timestamp": "2026-07-21T22:45:20.916Z",
+        "note": "Complaint submitted."
+      }
+    ]
+  },
+  {
+    "id": "CMP-2026-1003",
+    "title": "Database Server Connection Refused on ERP",
+    "description": "Critical server error: 'Connection refused to PostgreSQL database on port 5432' when faculty try to submit internal assignment grades.",
+    "category": "Technical",
+    "priority": "Critical",
+    "status": "Resolved",
+    "createdBy": "fac_dr_mehta",
+    "userEmail": "p.mehta@university.edu",
+    "assignedTo": "admin_devops",
+    "resolutionNote": "Restarted PostgreSQL service on server cluster nodes and expanded connection pool max limits from 100 to 300.",
+    "createdAt": "2026-07-20T10:45:20.916Z",
+    "updatedAt": "2026-07-22T08:45:20.916Z",
+    "slaHours": 24,
+    "statusHistory": [
+      {
+        "id": "HIS-301",
+        "status": "Open",
+        "updatedBy": "fac_dr_mehta",
+        "timestamp": "2026-07-20T10:45:20.916Z",
+        "note": "Complaint submitted."
+      },
+      {
+        "id": "HIS-302",
+        "status": "In Progress",
+        "updatedBy": "admin_devops",
+        "timestamp": "2026-07-20T20:45:20.916Z",
+        "note": "P1 Incident response team investigating DB socket overflow."
+      },
+      {
+        "id": "HIS-303",
+        "status": "Resolved",
+        "updatedBy": "admin_devops",
+        "timestamp": "2026-07-22T08:45:20.916Z",
+        "note": "Database cluster restarted and pool capacity expanded."
+      }
+    ]
+  },
+  {
+    "id": "CMP-2026-1004",
+    "title": "Library ID Card Scanner Not Reading Barcodes",
+    "description": "The optical scanner at the digital entry turnstile fails to scan student ID cards with worn barcodes, causing long queues during peak hours.",
+    "category": "Service",
+    "priority": "Low",
+    "status": "Closed",
+    "createdBy": "std_rohit_44",
+    "userEmail": "rohit.m@student.edu",
+    "assignedTo": "lib_admin_priya",
+    "resolutionNote": "Replaced turnstile laser barcode module with upgraded omnidirectional QR/Barcode scanner.",
+    "createdAt": "2026-07-18T18:45:20.916Z",
+    "updatedAt": "2026-07-22T02:45:20.916Z",
+    "slaHours": 96,
+    "statusHistory": [
+      {
+        "id": "HIS-401",
+        "status": "Open",
+        "updatedBy": "std_rohit_44",
+        "timestamp": "2026-07-18T18:45:20.916Z",
+        "note": "Complaint submitted."
+      },
+      {
+        "id": "HIS-402",
+        "status": "Resolved",
+        "updatedBy": "lib_admin_priya",
+        "timestamp": "2026-07-21T18:45:20.916Z",
+        "note": "Hardware replaced and calibrated."
+      },
+      {
+        "id": "HIS-403",
+        "status": "Closed",
+        "updatedBy": "std_rohit_44",
+        "timestamp": "2026-07-22T02:45:20.917Z",
+        "note": "User confirmed fix and closed complaint."
+      }
+    ]
+  }
+]
